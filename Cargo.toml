@@ -9,7 +9,7 @@ authors = ["itscheems"]
 serde = { version = "1.0", features = ["derive"] }
 
 [dev-dependencies]
-insta = { version = "1.46.1", features = ["yaml"] }
+insta = { version = "1.47.0", features = ["yaml"] }
 
 [profile.dev.package]
 insta.opt-level = 3
